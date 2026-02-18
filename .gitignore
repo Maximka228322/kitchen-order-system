@@ -1,0 +1,7 @@
+_pycache_/
+*.pyc
+
+.env
+
+*.log
+!docs/release_notes.log
